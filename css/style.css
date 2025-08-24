@@ -1,0 +1,27 @@
+html{
+font-size: clamp(1.125rem, 0.682vw + 0.989rem, 1.5rem);
+line-height: clamp(1.65rem, -0.068vw + 1.701rem, 1.688rem);
+}
+
+
+body{
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+
+*{
+  margin: 1.5em 0;
+}
+
+
+.flashcard {
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  padding: 20px;
+  margin: 10px;
+  width: 200px;
+  text-align: center;
+  box-shadow: 2px 2px 12px rgba(0,0,0,0.1);
+}
+
