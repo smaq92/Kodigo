@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -7,9 +8,10 @@
   <link rel="stylesheet" href="css/reset.css">
   <link rel="stylesheet" href="css/style.css">
 </head>
+
 <body>
   <header>
-    <nav>
+    <nav aria-label="Primary">
       <ul>
         <li><a href="#">FlashCards</a></li>
         <li><a href="resources.html">Resources</a></li>
@@ -18,16 +20,32 @@
   </header>
   <section>
     <h1>Front-end Interview Questions</h1>
-    <p>This is a collection of common front-end interview questions to help you prepare. Just flip each flash cards whenever you're ready.</p>
-      <div class="flashcard">
-        <div class="category">HTML</div>
-        <div class="question">What is the capital of France?</div>
-        <div class="answer">Paris</div>
-      </div>
+    <p>This is a collection of common front-end interview questions to help you prepare. Just flip each flash cards
+      whenever you're ready.</p>
+    <label for="flashcard-select">Category</label>
+    <select name="flashcard" id="flashcard-select">
+      <option value="1">HTML</option>
+      <option value="2">CSS</option>
+      <option value="3">JavaScript</option>
+    </select>
+    <article class="flashcard">
+      <details>
+        <summary class="question">What is the capital of France?</summary>
+        <p class="answer">Paris.</p>
+      </details>
+    </article>
+    <nav aria-label="flashcard controls">
+      <ul class="controls" role="list">
+        <li><button type="button" id="prev">Previous</button></li>
+        <li><button type="button" id="shuffle">Shuffle</button></li>
+        <li><button type="button" id="next">Next</button></li>
+      </ul>
+    </nav>
   </section>
   <footer>
     <p>&copy; 2023 Kodigo. All rights reserved.</p>
   </footer>
   <script src="js/main.js" defer></script>
 </body>
+
 </html>
